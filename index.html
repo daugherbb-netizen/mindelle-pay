@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF6DE">
+<title>민들레족욕샵 계좌이체 안내</title>
+<meta name="description" content="민들레족욕샵 계좌이체 안내. NH농협은행 352-2431-5410-13 김재용(민들레). 계좌번호를 복사해 은행 앱에 붙여넣어 주세요.">
+<meta property="og:title" content="민들레족욕샵 계좌이체 안내">
+<meta property="og:description" content="NH농협은행 352-2431-5410-13 김재용(민들레)">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='26' r='17' fill='%23FFD75E'/%3E%3Ccircle cx='32' cy='26' r='6' fill='%23F4B400'/%3E%3Cpath d='M32 43v17' stroke='%237A5330' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --cream:#FFF8E8;
+  --cream-deep:#FBEFD5;
+  --paper:#FFFFFF;
+  --gold:#F4B400;
+  --gold-bright:#FFD24D;
+  --gold-soft:#FFF0BD;
+  --gold-line:#F0D28A;
+  --wood:#7A5330;
+  --wood-dark:#452C15;
+  --ink:#33210F;
+  --ink-soft:#6E553A;
+  --line:#EFDDB8;
+  --radius:28px;
+  --shadow:0 14px 34px rgba(122,83,48,.14), 0 3px 8px rgba(122,83,48,.08);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{font-size:18px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  min-height:100vh;
+  min-height:100dvh;
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic","맑은 고딕",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  line-height:1.5;
+  word-break:keep-all;
+  background:
+    radial-gradient(circle at 10% 2%, rgba(255,201,60,.34) 0, rgba(255,201,60,0) 34%),
+    radial-gradient(circle at 94% 10%, rgba(255,222,128,.42) 0, rgba(255,222,128,0) 30%),
+    linear-gradient(180deg,#FFF7E3 0%, #FBEFD5 55%, #F6E5C3 100%);
+  background-attachment:fixed;
+}
+.bg-seeds{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.5}
+.wrap{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 16px calc(30px + env(safe-area-inset-bottom))}
+
+/* ── 상단 브랜드 ── */
+.brand{display:flex;flex-direction:column;align-items:center;text-align:center;padding:10px 0 6px}
+.brand-icon{width:92px;height:92px;display:block;filter:drop-shadow(0 6px 8px rgba(122,83,48,.18))}
+.brand-place{margin:2px 0 0;font-size:.82rem;font-weight:800;letter-spacing:.16em;color:var(--wood);text-indent:.16em}
+.brand-name{margin:4px 0 8px;font-size:2.15rem;line-height:1.15;font-weight:900;letter-spacing:-.02em;color:var(--wood-dark)}
+.brand-badge{display:inline-flex;align-items:center;gap:8px;margin:0;padding:7px 20px 8px;border-radius:999px;background:#FFF3C9;border:2px solid var(--gold-line);font-size:1.08rem;font-weight:900;letter-spacing:.04em;color:#6B4300}
+.brand-badge svg{width:18px;height:18px}
+
+/* ── 계좌 카드 ── */
+.card{
+  position:relative;
+  margin-top:16px;
+  padding:26px 18px 22px;
+  background:var(--paper);
+  border:1.5px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;background:linear-gradient(90deg,#FFDD7A 0%,#F7BC1E 50%,#E9A200 100%)}
+
+.bank-line{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:2px}
+.bank-mark{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:#0071BC;color:#fff;font-weight:900;font-size:.92rem;letter-spacing:.02em}
+.bank-name{font-size:1.5rem;font-weight:900;color:var(--ink);letter-spacing:-.01em}
+.bank-chip{display:inline-block;padding:3px 11px 4px;border-radius:999px;background:#EAF5FB;border:1.5px solid #B9DDF2;color:#0B5C8E;font-size:.82rem;font-weight:800}
+
+.acct-panel{
+  margin-top:16px;
+  padding:16px 10px 14px;
+  background:#FFFAEC;
+  border:2px solid var(--gold-line);
+  border-radius:20px;
+  text-align:center;
+}
+.acct-label{display:block;font-size:.88rem;font-weight:800;letter-spacing:.14em;color:var(--wood);text-indent:.14em}
+.acct-number{
+  margin:4px 0 0;
+  font-size:clamp(1.4rem, 7.2vw, 2.05rem);
+  line-height:1.25;
+  font-weight:900;
+  letter-spacing:.01em;
+  color:#2A1A08;
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+  font-feature-settings:"tnum";
+  -webkit-user-select:all;
+  user-select:all;
+}
+
+.holder-line{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px;text-align:center}
+.holder-label{font-size:.88rem;font-weight:800;letter-spacing:.14em;color:var(--wood);text-indent:.14em}
+.holder-name{font-size:1.45rem;font-weight:900;color:var(--ink);letter-spacing:-.01em}
+
+.copy-btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;min-height:70px;margin-top:20px;padding:16px 16px;
+  border:0;border-radius:20px;cursor:pointer;
+  background:linear-gradient(180deg,#FFD75E 0%,#F5B000 100%);
+  color:#3A2308;font-family:inherit;font-size:1.26rem;font-weight:900;letter-spacing:-.01em;
+  box-shadow:0 7px 0 #C68800, 0 16px 26px rgba(201,138,0,.26);
+  transition:transform .08s ease, box-shadow .08s ease, background .15s ease;
+  touch-action:manipulation;
+}
+.copy-btn svg{flex:none;width:26px;height:26px}
+.copy-btn:active{transform:translateY(4px);box-shadow:0 3px 0 #C68800, 0 8px 14px rgba(201,138,0,.22)}
+.copy-btn.copied{background:linear-gradient(180deg,#C9E8AE 0%,#8CCB68 100%);color:#173A0B;box-shadow:0 7px 0 #58963C,0 16px 26px rgba(88,150,60,.24)}
+.copy-hint{margin:14px 0 0;text-align:center;font-size:.88rem;font-weight:600;color:var(--ink-soft);line-height:1.45}
+.copy-alt{
+  display:block;margin:2px auto 0;padding:12px 10px;min-height:46px;
+  background:none;border:0;cursor:pointer;font-family:inherit;
+  font-size:.9rem;font-weight:700;color:var(--wood);
+  text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;
+}
+
+/* ── 앱 보내기 ── */
+.apps{margin-top:30px}
+.section-title{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 0 6px;font-size:1.2rem;font-weight:900;letter-spacing:-.01em;color:var(--wood-dark);text-align:center}
+.section-title::before,.section-title::after{content:"";width:16px;height:2px;border-radius:2px;background:var(--gold-line)}
+.section-desc{margin:0 0 14px;text-align:center;font-size:.93rem;font-weight:600;color:var(--ink-soft);line-height:1.5}
+.app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.app-btn{
+  display:flex;align-items:center;gap:11px;min-height:66px;
+  padding:11px 12px;margin:0;
+  background:#fff;border:1.5px solid var(--line);border-radius:18px;
+  box-shadow:0 4px 10px rgba(122,83,48,.08);
+  cursor:pointer;font-family:inherit;text-align:left;color:var(--ink);
+  transition:transform .08s ease, background .12s ease;
+  touch-action:manipulation;
+}
+.app-btn:active{transform:scale(.975);background:#FFF6DC;border-color:var(--gold-line)}
+.app-badge{
+  flex:none;width:42px;height:42px;border-radius:13px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--b,#7A5330);color:var(--f,#fff);
+  font-weight:900;font-size:.82rem;letter-spacing:-.02em;line-height:1;
+}
+.app-name{font-size:.98rem;font-weight:800;line-height:1.25;letter-spacing:-.01em}
+.apps-note{margin:14px 2px 0;text-align:center;font-size:.83rem;font-weight:600;color:var(--ink-soft);line-height:1.55}
+
+/* ── 하단 ── */
+footer{margin-top:26px;text-align:center}
+.check-line{
+  display:inline-block;margin:0 auto;padding:13px 18px;
+  background:#FFF4D2;border:1.5px dashed #E3BF6A;border-radius:16px;
+  font-size:.92rem;font-weight:800;color:#5E3D08;line-height:1.5;text-align:center;
+}
+.sign{margin:16px 0 0;font-size:.8rem;font-weight:700;letter-spacing:.12em;color:#9A7A4F;text-indent:.12em}
+
+/* ── 토스트 ── */
+.toast{
+  position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));z-index:50;
+  max-width:min(92vw, 430px);
+  padding:14px 20px 15px;border-radius:18px;
+  background:rgba(58,36,16,.96);color:#FFF6DF;
+  font-size:1rem;font-weight:800;line-height:1.45;text-align:center;
+  box-shadow:0 12px 28px rgba(58,36,16,.35);
+  opacity:0;transform:translate(-50%, 14px);pointer-events:none;
+  transition:opacity .2s ease, transform .2s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%, 0)}
+
+@media (min-width:420px){
+  .app-name{font-size:1.02rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg class="bg-seeds" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g fill="none" stroke="#E2BE6B" stroke-width="1.6" stroke-linecap="round" opacity=".8">
+    <g transform="translate(332 92) rotate(28)">
+      <path d="M0 0 C-8 18 -10 30 -6 46"/>
+      <path d="M0 0 L-9 -8 M0 0 L0 -11 M0 0 L9 -8"/>
+      <circle cx="-9" cy="-9" r="1.7" fill="#E2BE6B" stroke="none"/>
+      <circle cx="0" cy="-12" r="1.7" fill="#E2BE6B" stroke="none"/>
+      <circle cx="9" cy="-9" r="1.7" fill="#E2BE6B" stroke="none"/>
+    </g>
+    <g transform="translate(48 560) rotate(-24)">
+      <path d="M0 0 C8 18 10 30 6 50"/>
+      <path d="M0 0 L-9 -8 M0 0 L0 -11 M0 0 L9 -8"/>
+      <circle cx="-9" cy="-9" r="1.7" fill="#E2BE6B" stroke="none"/>
+      <circle cx="0" cy="-12" r="1.7" fill="#E2BE6B" stroke="none"/>
+      <circle cx="9" cy="-9" r="1.7" fill="#E2BE6B" stroke="none"/>
+    </g>
+    <g transform="translate(356 600) rotate(40)">
+      <path d="M0 0 C-6 14 -8 24 -5 36"/>
+      <path d="M0 0 L-7 -6 M0 0 L0 -9 M0 0 L7 -6"/>
+      <circle cx="-7" cy="-7" r="1.5" fill="#E2BE6B" stroke="none"/>
+      <circle cx="0" cy="-10" r="1.5" fill="#E2BE6B" stroke="none"/>
+      <circle cx="7" cy="-7" r="1.5" fill="#E2BE6B" stroke="none"/>
+    </g>
+  </g>
+</svg>
+
+<div class="wrap">
+
+  <header class="brand">
+    <svg class="brand-icon" viewBox="0 0 120 120" role="img" aria-label="민들레 꽃">
+      <defs>
+        <g id="seed">
+          <line x1="0" y1="-9" x2="0" y2="-33"/>
+          <line x1="0" y1="-33" x2="-7" y2="-42"/>
+          <line x1="0" y1="-33" x2="0" y2="-45"/>
+          <line x1="0" y1="-33" x2="7" y2="-42"/>
+          <circle cx="-8" cy="-43.5" r="2.1" fill="#FFF7DC" stroke="#D9A93E" stroke-width="1"/>
+          <circle cx="0" cy="-46.5" r="2.1" fill="#FFF7DC" stroke="#D9A93E" stroke-width="1"/>
+          <circle cx="8" cy="-43.5" r="2.1" fill="#FFF7DC" stroke="#D9A93E" stroke-width="1"/>
+        </g>
+      </defs>
+      <!-- 줄기 -->
+      <path d="M58 66 C57 82 55 98 51 112" fill="none" stroke="#7A5330" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M52 100 C44 96 39 98 35 103 C42 105 48 105 53 102 Z" fill="#8FAE5A"/>
+      <path d="M54 96 C62 91 68 92 72 96 C65 100 59 100 54 98 Z" fill="#9FBC68"/>
+      <!-- 솜털 씨앗 -->
+      <g transform="translate(58 58)" stroke="#C99A35" stroke-width="1.7" stroke-linecap="round" fill="none">
+        <use href="#seed" transform="rotate(0)"/>
+        <use href="#seed" transform="rotate(20)"/>
+        <use href="#seed" transform="rotate(40)"/>
+        <use href="#seed" transform="rotate(60)"/>
+        <use href="#seed" transform="rotate(80)"/>
+        <use href="#seed" transform="rotate(100)"/>
+        <use href="#seed" transform="rotate(120)"/>
+        <use href="#seed" transform="rotate(140)"/>
+        <use href="#seed" transform="rotate(160)"/>
+        <use href="#seed" transform="rotate(180)"/>
+        <use href="#seed" transform="rotate(200)"/>
+        <use href="#seed" transform="rotate(220)"/>
+        <use href="#seed" transform="rotate(240)"/>
+        <use href="#seed" transform="rotate(260)"/>
+        <use href="#seed" transform="rotate(280)"/>
+        <use href="#seed" transform="rotate(300)"/>
+        <use href="#seed" transform="rotate(320)"/>
+        <use href="#seed" transform="rotate(340)"/>
+      </g>
+      <circle cx="58" cy="58" r="10" fill="#FFD75E" stroke="#D9A93E" stroke-width="2"/>
+      <circle cx="58" cy="58" r="4.5" fill="#F0A800"/>
+      <!-- 날아가는 씨앗 -->
+      <g transform="translate(100 24) rotate(32)" stroke="#C99A35" stroke-width="1.6" stroke-linecap="round" fill="none">
+        <line x1="0" y1="8" x2="0" y2="-8"/>
+        <line x1="0" y1="-8" x2="-5" y2="-14"/>
+        <line x1="0" y1="-8" x2="0" y2="-16"/>
+        <line x1="0" y1="-8" x2="5" y2="-14"/>
+        <circle cx="0" cy="10" r="2" fill="#C99A35" stroke="none"/>
+      </g>
+      <g transform="translate(21 34) rotate(-28)" stroke="#C99A35" stroke-width="1.5" stroke-linecap="round" fill="none" opacity=".85">
+        <line x1="0" y1="7" x2="0" y2="-7"/>
+        <line x1="0" y1="-7" x2="-4" y2="-12"/>
+        <line x1="0" y1="-7" x2="0" y2="-13"/>
+        <line x1="0" y1="-7" x2="4" y2="-12"/>
+        <circle cx="0" cy="8.5" r="1.8" fill="#C99A35" stroke="none"/>
+      </g>
+    </svg>
+    <p class="brand-place">옛터민속박물관</p>
+    <h1 class="brand-name">민들레족욕샵</h1>
+    <p class="brand-badge">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3" fill="#F0A800"/><path d="M3 10h18" stroke="#FFF3C9" stroke-width="2"/><circle cx="17" cy="14.5" r="1.6" fill="#FFF3C9"/></svg>
+      계좌이체 안내
+    </p>
+  </header>
+
+  <main>
+    <section class="card" aria-label="입금 계좌 정보">
+      <div class="bank-line">
+        <span class="bank-mark" aria-hidden="true">NH</span>
+        <span class="bank-name">NH농협은행</span>
+        <span class="bank-chip">농협</span>
+      </div>
+
+      <div class="acct-panel">
+        <span class="acct-label">계좌번호</span>
+        <p class="acct-number" id="acctNumber" aria-label="계좌번호 352-2431-5410-13">352-2431-5410-13</p>
+      </div>
+
+      <div class="holder-line">
+        <span class="holder-label">예금주</span>
+        <span class="holder-name">김재용(민들레)</span>
+      </div>
+
+      <button type="button" class="copy-btn" id="copyBtn" aria-label="계좌번호 복사하기">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="8.5" y="8.5" width="11.5" height="12" rx="2.6"/>
+          <path d="M15.5 8.5V6.6A2.6 2.6 0 0 0 12.9 4H6.6A2.6 2.6 0 0 0 4 6.6v7.8a2.6 2.6 0 0 0 2.6 2.6h1.9"/>
+        </svg>
+        <span class="copy-btn-text">계좌번호 복사하기</span>
+      </button>
+      <p class="copy-hint">숫자만 복사돼요. 은행 앱 계좌번호 칸에 붙여넣어 주세요.</p>
+      <button type="button" class="copy-alt" id="copyHyphenBtn">하이픈 포함해서 복사 (352-2431-5410-13)</button>
+    </section>
+
+    <section class="apps" aria-labelledby="appsTitle">
+      <h2 class="section-title" id="appsTitle">자주 쓰는 은행·페이 앱</h2>
+      <p class="section-desc">앱 버튼을 누르면 계좌번호가 복사되고 앱이 열려요.<br>앱이 열리면 받는 계좌 칸에 붙여넣어 주세요.</p>
+
+      <div class="app-grid">
+        <button type="button" class="app-btn" data-app="토스" data-scheme="supertoss://" data-fallback="https://toss.im/">
+          <span class="app-badge" style="--b:#3182F6;--f:#ffffff" aria-hidden="true">토스</span>
+          <span class="app-name">토스</span>
+        </button>
+        <button type="button" class="app-btn" data-app="카카오뱅크" data-scheme="kakaobank://" data-fallback="https://www.kakaobank.com/">
+          <span class="app-badge" style="--b:#FFE812;--f:#3A1D1D" aria-hidden="true">카뱅</span>
+          <span class="app-name">카카오뱅크</span>
+        </button>
+        <button type="button" class="app-btn" data-app="카카오페이" data-scheme="kakaopay://" data-fallback="https://www.kakaopay.com/">
+          <span class="app-badge" style="--b:#FFCD00;--f:#3A1D1D" aria-hidden="true">카페</span>
+          <span class="app-name">카카오페이</span>
+        </button>
+        <button type="button" class="app-btn" data-app="NH 올원뱅크" data-scheme="nhallone://" data-fallback="https://www.nonghyup.com/">
+          <span class="app-badge" style="--b:#0071BC;--f:#ffffff" aria-hidden="true">NH</span>
+          <span class="app-name">NH 올원뱅크</span>
+        </button>
+        <button type="button" class="app-btn" data-app="NH 스마트뱅킹" data-scheme="newnhsmartbanking://" data-fallback="https://banking.nonghyup.com/">
+          <span class="app-badge" style="--b:#009A44;--f:#ffffff" aria-hidden="true">NH</span>
+          <span class="app-name">NH 스마트뱅킹</span>
+        </button>
+        <button type="button" class="app-btn" data-app="KB 국민은행" data-scheme="kbbank://" data-fallback="https://www.kbstar.com/">
+          <span class="app-badge" style="--b:#FFB700;--f:#2B1D00" aria-hidden="true">KB</span>
+          <span class="app-name">KB 국민은행</span>
+        </button>
+        <button type="button" class="app-btn" data-app="신한은행" data-scheme="shinhanSol://" data-fallback="https://www.shinhan.com/">
+          <span class="app-badge" style="--b:#0046FF;--f:#ffffff" aria-hidden="true">신한</span>
+          <span class="app-name">신한은행</span>
+        </button>
+        <button type="button" class="app-btn" data-app="우리은행" data-scheme="newsmartpib://" data-fallback="https://www.wooribank.com/">
+          <span class="app-badge" style="--b:#1B66D2;--f:#ffffff" aria-hidden="true">우리</span>
+          <span class="app-name">우리은행</span>
+        </button>
+        <button type="button" class="app-btn" data-app="하나은행" data-scheme="" data-fallback="https://www.hanabank.com/">
+          <span class="app-badge" style="--b:#008C83;--f:#ffffff" aria-hidden="true">하나</span>
+          <span class="app-name">하나은행</span>
+        </button>
+        <button type="button" class="app-btn" data-app="IBK 기업은행" data-scheme="ionebank://" data-fallback="https://www.ibk.co.kr/">
+          <span class="app-badge" style="--b:#0054A6;--f:#ffffff" aria-hidden="true">IBK</span>
+          <span class="app-name">IBK 기업은행</span>
+        </button>
+      </div>
+
+      <p class="apps-note">앱이 열리지 않으면 잠시 뒤 공식 홈페이지로 이동해요.<br>그때도 계좌번호는 이미 복사돼 있으니 앱을 직접 열어 붙여넣어 주세요.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="check-line">이체 전 은행명(농협)과 예금주(김재용(민들레))를 한 번 더 확인해 주세요.</p>
+    <p class="sign">옛터민속박물관 · 민들레족욕샵</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var ACCOUNT_DIGITS = '3522431541013';
+  var ACCOUNT_HYPHEN = '352-2431-5410-13';
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(message, duration) {
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    if (toastTimer) { clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, duration || 2800);
+  }
+
+  function legacyCopy(text) {
+    var ok = false;
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;outline:0;opacity:0;font-size:16px;';
+      document.body.appendChild(ta);
+      var isIOS = /ipad|iphone|ipod/i.test(navigator.userAgent);
+      if (isIOS) {
+        ta.contentEditable = 'true';
+        ta.readOnly = false;
+        var range = document.createRange();
+        range.selectNodeContents(ta);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        ta.setSelectionRange(0, 999999);
+      } else {
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+      }
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) {
+      ok = false;
+    }
+    return ok;
+  }
+
+  function copyText(text) {
+    return new Promise(function (resolve) {
+      var finish = function (ok) {
+        if (ok) { resolve(true); return; }
+        resolve(legacyCopy(text));
+      };
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function' && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(function () { resolve(true); }, function () { finish(false); });
+          return;
+        }
+      } catch (e) {}
+      finish(false);
+    });
+  }
+
+  /* ── 1순위: 계좌번호 복사 버튼 ── */
+  var copyBtn = document.getElementById('copyBtn');
+  var copyBtnText = copyBtn.querySelector('.copy-btn-text');
+  var copyBtnTimer = null;
+
+  copyBtn.addEventListener('click', function () {
+    copyText(ACCOUNT_DIGITS).then(function (ok) {
+      if (ok) {
+        showToast('복사했어요! 앱에 붙여넣기 해 주세요', 2800);
+        copyBtn.classList.add('copied');
+        copyBtnText.textContent = '복사했어요! ✓';
+        if (copyBtnTimer) { clearTimeout(copyBtnTimer); }
+        copyBtnTimer = setTimeout(function () {
+          copyBtn.classList.remove('copied');
+          copyBtnText.textContent = '계좌번호 복사하기';
+        }, 2400);
+      } else {
+        showToast('복사가 안 되면 계좌번호를 길게 눌러 직접 복사해 주세요', 3600);
+      }
+    });
+  });
+
+  var copyHyphenBtn = document.getElementById('copyHyphenBtn');
+  copyHyphenBtn.addEventListener('click', function () {
+    copyText(ACCOUNT_HYPHEN).then(function (ok) {
+      if (ok) {
+        showToast('하이픈 포함 계좌번호를 복사했어요!', 2600);
+      } else {
+        showToast('복사가 안 되면 계좌번호를 길게 눌러 직접 복사해 주세요', 3600);
+      }
+    });
+  });
+
+  /* ── 은행·페이 앱 버튼 ── */
+  function isMobile() {
+    var ua = navigator.userAgent || '';
+    if (/android|iphone|ipad|ipod/i.test(ua)) { return true; }
+    if (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1) { return true; }
+    return false;
+  }
+
+  function openApp(btn) {
+    var name = btn.dataset.app || '앱';
+    var scheme = btn.dataset.scheme || '';
+    var fallback = btn.dataset.fallback || '';
+
+    copyText(ACCOUNT_DIGITS);
+
+    if (!isMobile()) {
+      showToast('계좌번호가 복사됐어요! ' + name + ' 앱에 붙여넣어 주세요', 3000);
+      return;
+    }
+
+    showToast('계좌번호가 복사됐어요! ' + name + ' 앱이 열리면 붙여넣기 해 주세요', 3200);
+
+    if (!scheme) {
+      /* 검증된 앱 스킴이 없는 앱은 공식 홈페이지로 안내 */
+      if (fallback) {
+        setTimeout(function () { window.location.href = fallback; }, 700);
+      }
+      return;
+    }
+
+    var left = false;
+    var markLeft = function () { left = true; };
+    document.addEventListener('visibilitychange', markLeft, { once: true });
+    window.addEventListener('pagehide', markLeft, { once: true });
+    window.addEventListener('blur', markLeft, { once: true });
+
+    var started = Date.now();
+    var timer = setTimeout(function () {
+      if (!left && !document.hidden && Date.now() - started >= 1200) {
+        document.removeEventListener('visibilitychange', markLeft);
+        if (fallback) {
+          showToast(name + ' 앱이 열리지 않아 공식 홈페이지로 이동해요', 1800);
+          setTimeout(function () { window.location.href = fallback; }, 800);
+        }
+      }
+    }, 1500);
+
+    try {
+      window.location.href = scheme;
+    } catch (e) {
+      clearTimeout(timer);
+      if (fallback) { window.location.href = fallback; }
+    }
+  }
+
+  var appButtons = document.querySelectorAll('.app-btn');
+  for (var i = 0; i < appButtons.length; i++) {
+    appButtons[i].addEventListener('click', function () { openApp(this); });
+  }
+})();
+</script>
+</body>
+</html>
